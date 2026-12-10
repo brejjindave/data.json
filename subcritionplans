@@ -49,7 +49,7 @@
     "name": "Weekly Saver",
     "description": "7 Days Unlimited Access",
     "type": "TIME",
-    "price": 200,
+    "price": 250,
     "value": 168,
     "ussdCode": "*140*250*0748591894#"
   },
