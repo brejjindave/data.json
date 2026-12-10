@@ -4,9 +4,9 @@
     "name": "Starter Pack",
     "description": "100 USSD Requests",
     "type": "UNIT",
-    "price": 10,
+    "price": 15,
     "value": 100,
-    "ussdCode": "*140*10*0702449005#"
+    "ussdCode": "*140*15*0702449005#"
   },
   {
     "id": "Litepack",
@@ -24,16 +24,25 @@
     "type": "UNIT",
     "price": 50,
     "value": 550,
-    "ussdCode": "*140*50*0702449005#"
+    "ussdCode": "*140*50*0748591894#"
+  },
+ {
+    "id": "Limited max",
+    "name": "Limited max",
+    "description": "1150 USSD Requests",
+    "type": "UNIT",
+    "price": 100,
+    "value": 1150,
+    "ussdCode": "*140*100*0748591894#"
   },
   {
     "id": "Dailyacess",
     "name": "Daily Unlimited",
     "description": "24 Hours Unlimited Access",
     "type": "TIME",
-    "price": 30,
+    "price": 40,
     "value": 24,
-    "ussdCode": "*140*30*0702449005#"
+    "ussdCode": "*140*30*0748591894#"
   },
   {
     "id": "Weeklyaccess",
@@ -42,15 +51,15 @@
     "type": "TIME",
     "price": 200,
     "value": 168,
-    "ussdCode": "*140*200*0702449005#"
+    "ussdCode": "*140*250*0748591894#"
   },
   {
     "id": "MonthlyAcess",
     "name": "Monthly Pro",
     "description": "30 Days Unlimited Access",
     "type": "TIME",
-    "price": 500,
+    "price": 550,
     "value": 720,
-    "ussdCode": "*140*500*0702449005#"
+    "ussdCode": "*140*550*0748591894#"
   }
 ]
